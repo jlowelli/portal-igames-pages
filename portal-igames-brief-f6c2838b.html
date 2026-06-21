@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简明使用指南 · 爱游戏体育</title>
+  <style>
+    /* 极简留白 + 窄正文宽度 + 清晰层级 */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #fafaf8;
+      color: #1d1d1b;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      padding: 2rem 1rem 3rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .page {
+      max-width: 640px;
+      width: 100%;
+    }
+
+    /* 标题层级 */
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 550;
+      letter-spacing: -0.01em;
+      margin-top: 1.6rem;
+      margin-bottom: 0.4rem;
+      line-height: 1.25;
+    }
+
+    .subhead {
+      font-size: 1.05rem;
+      color: #5a5a58;
+      border-left: 3px solid #bbb;
+      padding-left: 1rem;
+      margin-bottom: 2.2rem;
+      font-weight: 380;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin-top: 2.4rem;
+      margin-bottom: 0.6rem;
+      letter-spacing: -0.01em;
+      border-bottom: 1px solid #e2e2df;
+      padding-bottom: 0.25rem;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 480;
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      margin-bottom: 1.1rem;
+      color: #2e2e2c;
+    }
+
+    /* 卡片——窄圆角、微阴影，不带分割色块 */
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.6rem 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03), 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 亮点列表 —— 无图标，干净圆点 */
+    .highlights {
+      list-style: none;
+      padding: 0;
+      margin: 0.8rem 0 0;
+    }
+
+    .highlights li {
+      position: relative;
+      padding-left: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #2a2a28;
+    }
+
+    .highlights li::before {
+      content: "·";
+      position: absolute;
+      left: 0.1rem;
+      font-weight: 700;
+      color: #6f6f6c;
+    }
+
+    /* 场景 / 使用建议块 —— 轻上边距 */
+    .scenario-item {
+      margin-top: 1.2rem;
+      padding-top: 0.2rem;
+    }
+
+    .scenario-item strong {
+      font-weight: 530;
+      color: #1d1d1b;
+    }
+
+    /* 提示卡（FAQ摘要 / 访问说明） */
+    .note-box {
+      background: #f3f3f0;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1.6rem 0;
+      font-size: 0.95rem;
+      color: #2f2f2d;
+    }
+
+    .note-box p {
+      margin-bottom: 0.4rem;
+    }
+
+    .note-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 链接：柔和、不刺眼 */
+    a {
+      color: #2d6a4f;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+
+    a:hover,
+    a:focus {
+      border-bottom-color: #2d6a4f;
+      outline: none;
+    }
+
+    /* 响应式 */
+    @media (max-width: 480px) {
+      body {
+        padding: 1.2rem 0.8rem 2rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      .card {
+        padding: 1rem 1.1rem;
+      }
+      .note-box {
+        padding: 0.8rem 1rem;
+      }
+    }
+
+    /* 极简 footer */
+    .meta-note {
+      margin-top: 2.8rem;
+      font-size: 0.85rem;
+      color: #7c7c79;
+      border-top: 1px solid #e6e6e2;
+      padding-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <h1>爱游戏体育 · 简明指南</h1>
+  <div class="subhead">从浏览到使用，一份温和的路线参考</div>
+
+  <p>
+    对于希望快速了解体育内容平台的朋友来说，清晰的索引与克制的提醒往往比繁复的推介更有帮助。<strong>爱游戏体育</strong> 作为一类综合性体育资讯与互动入口，其价值在于内容广度与访问便利性之间的平衡。下面我们从摘要、功能亮点、使用场景以及访问注意事项几个方面，提供一份务实的说明。
+  </p>
+
+  <!-- 摘要卡片 -->
+  <div class="card">
+    <p><strong>摘要</strong><br>
+    <a href="https://portal-igames-sport.com">爱游戏体育</a> 聚合了多品类体育动态、赛事数据以及社区讨论内容。平台结构偏向简洁，主要面向希望快速获取体育信息或参与轻量互动的用户。本文既不夸大功能，也不引导过量行为，仅作为一份安静的参考。</p>
+  </div>
+
+  <h2>核心特点</h2>
+  <ul class="highlights">
+    <li><strong>分类清晰</strong> — 热门赛事、联赛专题与实时动态以卡片式分区呈现，减少浏览负担。</li>
+    <li><strong>轻量化访问</strong> — 页面加载速度相对稳定，对移动设备友好，无需额外插件。</li>
+    <li><strong>内容中立性</strong> — 以信息展示为主，不嵌入自动播放或强引导弹窗。</li>
+    <li><strong>常规更新节奏</strong> — 赛程、比分等内容按固定周期刷新，适合日常查阅。</li>
+  </ul>
+
+  <h2>使用建议 · 场景举例</h2>
+
+  <div class="scenario-item">
+    <strong>日常信息浏览</strong><br>
+    快速查看当日重点赛事时间、联赛积分或短讯。建议将 <a href="https://portal-igames-sport.com">爱游戏体育</a> 加入浏览器书签，而非依赖第三方推送，以保持自主节奏。
+  </div>
+
+  <div class="scenario-item">
+    <strong>赛前赛后参考</strong><br>
+    比赛前浏览阵容预测与数据前瞻；赛后对比技术统计。平台不提供投注或即时赔率，专注内容本身。
+  </div>
+
+  <div class="scenario-item">
+    <strong>轻社区互动</strong><br>
+    部分内容下方设有留言区域，可浏览他人观点或参与讨论。注意保持礼貌与理性，避免过度争论。
+  </div>
+
+  <!-- 访问提醒 —— 可信但克制 -->
+  <div class="note-box">
+    <p><strong>访问说明 · 几点提醒</strong></p>
+    <p>▪ 确保网络环境稳定，部分区域可能需要对域名有基础认知。<br>
+    ▪ 平台不收集个人敏感信息，常规浏览无需注册。<br>
+    ▪ 如果遇到加载异常，可稍后重试或检查网络设置。<br>
+    ▪ 本页仅为信息介绍，不构成任何形式的使用担保或承诺。</p>
+  </div>
+
+  <h2>常见疑问摘要</h2>
+  <p><strong>需要下载应用吗？</strong><br>
+  不需要。直接通过浏览器访问 <a href="https://portal-igames-sport.com">爱游戏体育</a> 即可获得完整内容，目前没有强制安装客户端的必要。</p>
+
+  <p><strong>内容是否收费？</strong><br>
+  绝大多数板块免费开放。如果未来出现特定增值服务，平台会以明显方式标注，请留意页面说明。</p>
+
+  <p><strong>如何判断信息时效？</strong><br>
+  赛事数据与新闻通常标注发布时间或比赛日期，可以作为时效参考。若有疑问可对比多个来源。</p>
+
+  <!-- 再次自然嵌入链接，保持句子通顺 -->
+  <p>
+    无论你是初识体育内容，还是希望找一个安静的信息落脚点，<a href="https://portal-igames-sport.com">爱游戏体育</a> 都提供了一种低门槛的选择。合理分配时间、保持独立判断，比任何页面都更重要。
+  </p>
+
+  <div class="meta-note">
+    本页内容仅供信息参考 · 非官方页面 · 请根据个人情况自主决定
+  </div>
+
+</div>
+</body>
+</html>
