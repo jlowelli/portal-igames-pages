@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>纬来体育 · 再访记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9f8f6;
+            color: #1e1e1e;
+            font-family: "Noto Serif SC", "Source Han Serif CN", "Georgia", serif;
+            line-height: 1.75;
+            padding: 2.5rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 竖向留白 */
+        .hero {
+            margin-bottom: 3rem;
+        }
+
+        .hero short {
+            display: block;
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 0.04em;
+            color: #a4866b;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            line-height: 1.3;
+            letter-spacing: 0.01em;
+            color: #1e1e1e;
+            border-bottom: 1px solid #ddd3c6;
+            padding-bottom: 1rem;
+        }
+
+        .hero p {
+            color: #5c5147;
+            font-size: 1rem;
+            max-width: 580px;
+            margin-top: 1.2rem;
+        }
+
+        .section {
+            margin: 2.8rem 0;
+        }
+
+        .section h2 {
+            font-size: 1.3rem;
+            font-weight: 450;
+            color: #3b3a37;
+            letter-spacing: 0.02em;
+            border-left: 3px solid #c9b39d;
+            padding-left: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .section p {
+            margin-bottom: 1.2rem;
+            color: #2e2b28;
+            font-size: 0.98rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+            margin: 1.8rem 0 2rem;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            border: 1px solid #e5ddd4;
+            border-radius: 0px;
+            padding: 1.3rem 1.4rem;
+            transition: background 0.1s ease;
+        }
+
+        .feature-card strong {
+            display: block;
+            font-weight: 500;
+            font-size: 1.05rem;
+            color: #6d5b4a;
+            margin-bottom: 0.3rem;
+        }
+
+        .feature-card span {
+            font-size: 0.93rem;
+            color: #4e4843;
+            line-height: 1.65;
+        }
+
+        .inline-link {
+            color: #8b6f55;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s;
+            font-weight: 450;
+        }
+
+        .inline-link:hover {
+            border-bottom-color: #8b6f55;
+        }
+
+        .quiet-note {
+            background: #f4f1ed;
+            padding: 1.5rem 1.8rem;
+            margin: 2.2rem 0 2.8rem;
+            border-left: 3px solid #cbb9a7;
+            font-style: normal;
+            color: #3d3a36;
+        }
+
+        .quiet-note p {
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-brief {
+            margin-top: 2.2rem;
+            border-top: 1px solid #e0d7cd;
+            padding-top: 2rem;
+        }
+
+        .faq-brief details {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #ede7e0;
+            padding-bottom: 0.8rem;
+        }
+
+        .faq-brief summary {
+            font-weight: 440;
+            cursor: pointer;
+            color: #4b413b;
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-brief summary::before {
+            content: "→";
+            margin-right: 0.6rem;
+            color: #b09880;
+            font-size: 1rem;
+        }
+
+        .faq-brief details[open] summary::before {
+            content: "↓";
+        }
+
+        .faq-brief .answer {
+            margin-top: 0.6rem;
+            padding-left: 1.5rem;
+            color: #4e4843;
+            font-size: 0.92rem;
+        }
+
+        .closing {
+            margin-top: 3.5rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #dcd3c9;
+            font-size: 0.95rem;
+            color: #6e6359;
+        }
+
+        .closing p {
+            margin-bottom: 0.6rem;
+        }
+
+        .closing .muted {
+            color: #94897e;
+        }
+
+        @media (min-width: 540px) {
+            body {
+                padding: 4rem 2rem;
+            }
+
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (min-width: 720px) {
+            .hero short {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 开场 -->
+        <div class="hero">
+            <short>又一次，你记得这里</short>
+            <h1>纬来体育 · 再访</h1>
+            <p>有些页面，你曾经打开过，然后关掉。后来某天又想起，在搜索栏里输入熟悉的字母。网址还在，内容也还在——像一位从不催促的老朋友。</p>
+        </div>
+
+        <!-- 承接叙述 -->
+        <div class="section">
+            <h2>不止是收藏夹里的一个名字</h2>
+            <p>大多数人把喜欢的站点放进书签，然后遗忘。但总有一些地方值得你主动回来，哪怕只是花几分钟看看有没有新的动向。<a href="https://portal-weilaisport.com" class="inline-link">纬来体育</a>就是这样一个去处——它不喧哗，但你每次返回都能找到熟悉的界面和持续更新的信息。</p>
+            <p>我重新打开它的那天，浏览器历史记录里还留着半年前的条目。页面加载完，布局没有变，但内容已经换过几轮。这种“仍然在生长”的感觉，让人愿意把它留在手边。</p>
+        </div>
+
+        <!-- 特点列表 卡片式 -->
+        <div class="section">
+            <h2>为什么值得持续留意</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <strong>克制的更新节奏</strong>
+                    <span>不追求每日轰炸，而是有选择地呈现。每次回来都能看到新的东西，却不会被信息淹没。</span>
+                </div>
+                <div class="feature-card">
+                    <strong>一致的浏览感受</strong>
+                    <span>界面保持稳定，没有突兀的改版或弹窗。熟悉的位置和导航，让你直接进入状态。</span>
+                </div>
+                <div class="feature-card">
+                    <strong>低门槛的回归</strong>
+                    <span>不需要重新注册或关注一堆社交账号。打开页面，就是上次离开时的延续。</span>
+                </div>
+                <div class="feature-card">
+                    <strong>安静的陪伴感</strong>
+                    <span>在众多嘈杂的站点中，它保持着自己的语调和距离。你不必时刻盯着，但知道它在那里。</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 场景段落 -->
+        <div class="section">
+            <h2>一个习惯的自然形成</h2>
+            <p>起初只是偶然点开，后来变成每隔几周回去看一眼。不需要提醒，也不必强迫——当页面本身足够清爽，回归就成了一件自然的事。我把 <a href="https://portal-weilaisport.com" class="inline-link">纬来体育</a> 放在书签栏的第二个位置，既不显眼也不隐蔽，像是房间里一个固定的摆设。</p>
+            <p>有时候在深夜打开，页面上的信息寥寥数条，却恰好填补了某个空白。你不需要一直刷新，也不需要担心错过什么——它就在那里，等你准备好再看。</p>
+        </div>
+
+        <!-- 温和提示块 -->
+        <div class="quiet-note">
+            <p>◈ 如果你也曾把它收藏过，不妨今天再点开一次。</p>
+            <p>◈ 页面没有改变太多——改变的可能是你阅读它的心情。</p>
+        </div>
+
+        <!-- FAQ 摘要 精简 -->
+        <div class="faq-brief">
+            <details>
+                <summary>这个页面跟之前有什么不同？</summary>
+                <div class="answer">每一次访问都会看到内容上的延续和微调。整体风格和定位保持一致，但具体条目会随着时间更新。</div>
+            </details>
+            <details>
+                <summary>需要注册或登录才能使用吗？</summary>
+                <div class="answer">不需要。直接打开 <a href="https://portal-weilaisport.com" class="inline-link">纬来体育</a> 即可浏览，没有强制注册环节，也不要求留下个人信息。</div>
+            </details>
+            <details>
+                <summary>为什么建议收藏而不是每次搜索？</summary>
+                <div class="answer">收藏可以让你直接回到页面，避免中途被其他信息干扰。同时也是一种轻微的承诺——给自己一个“还会再来”的暗示。</div>
+            </details>
+        </div>
+
+        <!-- 结尾 -->
+        <div class="closing">
+            <p>书签里的站点很多，但真正愿意再次打开的不多。</p>
+            <p>如果你已经来过，不妨让这次成为一次新的开始。</p>
+            <p class="muted">—— 保持关注，不一定要时刻在线，只要记得回来。</p>
+        </div>
+    </div>
+</body>
+</html>
